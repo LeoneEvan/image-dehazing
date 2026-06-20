@@ -1,0 +1,19 @@
+# 图像去雾系统 依赖清单
+# 安装：pip install -r requirements.txt
+
+# 界面框架
+PyQt5>=5.15
+
+# 图像处理（必须是 contrib 版，含导向滤波 cv2.ximgproc.guidedFilter；
+# 代码有手写回退，装普通 opencv-python 也能跑，但建议装 contrib 版）
+opencv-contrib-python>=4.5
+
+# 矩阵运算
+numpy>=1.20
+
+# 指标计算 PSNR/SSIM
+# 注意：>=0.19 才有彩色 SSIM 的 channel_axis 参数，低版本会报错
+scikit-image>=0.19
+
+# 直方图对比绘图
+matplotlib>=3.4
